@@ -1,0 +1,185 @@
+@font-face {
+	font-family: "Quake Cyr";
+	src: url("../fonts/quake-cyr/quake-cyr.eot");
+	/* IE9 Compat Modes */
+	src: url("../fonts/quake-cyr/quake-cyr.eot?#iefix") format("embedded-opentype"),
+		/* IE6-IE8 */
+		url("../fonts/quake-cyr/quake-cyr.otf") format("opentype"),
+		/* Open Type Font */
+		url("../fonts/quake-cyr/quake-cyr.svg") format("svg"),
+		/* Legacy iOS */
+		url("../fonts/quake-cyr/quake-cyr.ttf") format("truetype"),
+		/* Safari, Android, iOS */
+		url("../fonts/quake-cyr/quake-cyr.woff") format("woff"),
+		/* Modern Browsers */
+		url("../fonts/quake-cyr/quake-cyr.woff2") format("woff2");
+	/* Modern Browsers */
+	font-weight: normal;
+	font-style: normal;
+}
+
+:root {
+	--main-color: #000;
+	--logo-color: #FBE5D8;
+	--primary-color: #AD4359;
+	--secondary-color: #E9BCB9;
+	--gray: #787878;
+}
+
+.container {
+	width: 1391px;
+	margin: 0 auto;
+}
+
+body {
+	font-family: "Montserrat", sans-serif;
+}
+
+.wrapper {
+	min-height: calc(100vh - 44px);
+}
+
+a {
+	text-decoration: none;
+}
+
+ol {
+	list-style-type: auto;
+	padding-left: 1em;
+}
+
+.header {
+	background-color: var(--primary-color);
+
+	margin-bottom: 30px;
+}
+
+.header>.container {
+	display: flex;
+	justify-content: center;
+}
+
+.header_logo {
+	color: var(--logo-color);
+	font-size: 64px;
+	padding: 12px 0px;
+	font-family: "Quake Cyr", 'Times New Roman', Times, serif;
+}
+
+.header_nav {
+	background-color: var(--secondary-color);
+}
+
+.header_nav a {
+	color: var(--main-color);
+	font-size: 24px;
+}
+
+.header_nav a:hover {
+	color: var(--primary-color);
+}
+
+.nav_list {
+	display: flex;
+	justify-content: space-between;
+	padding: 7px 0px;
+}
+
+.search {
+	display: flex;
+	justify-content: space-between;
+	margin-bottom: 30px;
+}
+
+.search_input {
+	width: 70%;
+	padding: 9px 25px;
+
+	border: 0;
+	background-color: var(--secondary-color);
+	border-radius: 23px;
+	font-size: 24px;
+}
+
+.search_input:focus {
+	outline: none;
+}
+
+.search_button {
+	width: 15%;
+	display: flex;
+    justify-content: center;
+    align-items: center;
+
+	background-color: var(--primary-color);
+	border: 0;
+	border-radius: 23px;
+	color: var(--logo-color);
+}
+
+.title {
+	display: flex;
+	justify-content: center;
+	margin-bottom: 90px;
+
+	font-family: "Quake Cyr", 'Times New Roman', Times, serif;
+	font-size: 36px;
+	color: var(--primary-color);
+}
+
+.contant {
+	padding-bottom: 80px;
+}
+
+.img-text_block {
+	display: flex;
+	justify-content: space-between;
+}
+
+.img-container {
+	position: relative;
+	height: 450px;
+	margin-left: 100px;
+}
+
+.img-container > * {
+	height: 100%;
+}
+
+.blur-background {
+	position: absolute;
+    background: rgb(173, 67, 89);
+    filter: blur(40px);
+    z-index: -1;
+	width: 130%;
+	height: 130%;
+	top: -15%;
+    left: -15%;
+}
+
+.foreground-image {
+	position: relative;
+	z-index: 2;
+	box-shadow: 0 15px 15px rgb(0 0 0 / 35%);
+}
+
+.img-text_block > .text_wrapper {
+	width: 50%;
+
+	font-size: 32px;
+}
+
+.footer {
+	background-color: var(--secondary-color);
+
+	padding: 14px 0px;
+	display: flex;
+	justify-content: center;
+}
+
+/* ERROR PAGE */
+
+.error_img {
+	display: flex;
+	justify-content: center;
+}
